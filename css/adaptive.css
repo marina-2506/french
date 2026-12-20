@@ -1,0 +1,565 @@
+@media screen and (max-width: 1399px) {
+    .present {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .main {
+        padding-bottom: 160px;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .main-content__image {
+        left: -100px;
+        top: 75px;
+    }
+
+    .main-content__image::after {
+        width: 95px;
+        height: 95px;
+    }
+
+    .main-content__image::before {
+        width: 95px;
+        height: 95px;
+    }
+
+    .order__image-strawberry {
+        left: 20px;
+    }
+}
+
+@media screen and (max-width: 1049px) {
+    .order__info-strawberry {
+        right: 125px;
+    }
+
+    .about__info-img {
+        max-width: 100%;
+    }
+
+    .about__info-image {
+        width: 450px;
+    }
+}
+
+@media screen and (max-width: 960px) {
+    .main-content__container {
+        flex-wrap: wrap;
+    }
+
+    .main-content__image {
+        top: -70px;
+        left: 150px;
+    }
+
+    .about__info {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding-bottom: 88px;
+    }
+
+    .about__info-description {
+        max-width: 671px;
+    }
+
+    .about__info-title {
+        text-align: center;
+        max-width: 475px;
+        justify-self: center;
+    }
+
+    .about__info-text {
+        text-align: center;
+        max-width: 671px;
+        margin-bottom: 40px;
+    }
+
+    .about__info-image {
+        width: 302px;
+    }
+
+    .advantages {
+        justify-content: center;
+        grid-template-columns: 220px 220px;
+        grid-gap: 54px;
+    }
+
+    .advantage {
+        text-align: center;
+    }
+
+    .advantage__point {
+        justify-self: center;
+    }
+
+    .order {
+        padding-top: 120px;
+    }
+
+    .order__image {
+        order: 2;
+        position: absolute;
+        bottom: -100px;
+        right: 20px;
+        width: 352px;
+    }
+
+    .order__img {
+        max-width: 100%;
+    }
+
+    .order__info {
+        order: 1;
+    }
+
+    .order__title {
+        white-space: nowrap;
+    }
+
+    .order__image-strawberry {
+        top: 205px;
+        left: 430px;
+        width: 72px;
+    }
+
+    .order__image-strawberry-img {
+        max-width: 100%;
+    }
+
+    .order__info-strawberry {
+        right: 110px;
+        bottom: 400px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header__phone {
+        display: none;
+    }
+
+    .menu {
+        margin-left: 83px;
+    }
+
+    .menu__link {
+        white-space: nowrap;
+    }
+
+    .main {
+        padding: 38px 0 62px 0;
+    }
+
+    .white-space {
+        white-space: normal;
+        display: inline-block;
+    }
+
+    .order__image-strawberry {
+        left: 355px;
+    }
+
+    .footer {
+        padding: 76px 0 59px 0;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .main {
+        padding: 34px 0 100px 0;
+    }
+
+    .main__content {
+        padding-top: 87px;
+    }
+
+    .main-content__container {
+        justify-content: center;
+    }
+
+    .main-content__info {
+        text-align: center;
+    }
+
+    .main-content__title {
+        margin-bottom: 40px;
+    }
+
+    .main-content__text {
+        justify-self: center;
+        max-width: 580px;
+        margin-bottom: 40px;
+    }
+
+    .main-content__image {
+        top: 0;
+        left: 0;
+        margin-top: 38px;
+    }
+
+    .order {
+        padding: 100px 0 77px 0;
+    }
+
+    .order__container {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .order__image {
+        display: none;
+    }
+
+    .order__image-strawberry {
+        top: 140px;
+        left: 510px;
+    }
+
+    .order__title {
+        margin-bottom: 44px;
+    }
+
+    .order__description {
+        margin-bottom: 35px;
+    }
+
+    .order__input {
+        width: 344px;
+    }
+
+    .order__button {
+        width: 343px;
+    }
+
+    .order__info-strawberry {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 620px) {
+    .menu {
+        display: none;
+    }
+
+    .menu__list {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        margin: 0 auto;
+    }
+
+    .menu {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        top: 0;
+        left: 0;
+        background: #000000c9;
+    }
+
+    .menu__item {
+        margin: 15px 0;
+    }
+
+    .menu__link {
+        color: white;
+        font-size: 20px;
+    }
+
+    .header__burger {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        order: 2;
+    }
+
+    .header__burger-svg {
+        width: 36px;
+        height: 36px;
+        fill: #821328;
+    }
+
+    .menu.open {
+        display: flex;
+        align-items: center;
+        z-index: 99;
+    }
+
+    .menu__close {
+        display: block;
+        width: 24px;
+        height: 24px;
+        fill: white;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+    }
+
+    .header__container {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .header__logo {
+        order: 1;
+    }
+
+    .main {
+        padding-bottom: 43px;
+    }
+
+    .main-content__title {
+        font-size: 32px;
+
+    }
+
+    .main-content__text {
+        font-size: 16px;
+    }
+
+    .main-content__image {
+        width: 250px;
+    }
+
+    .main-content__image::after {
+        width: 50px;
+        height: 50px;
+        top: 50px;
+        left: 100px;
+    }
+
+    .main-content__image::before {
+        width: 50px;
+        height: 50px;
+        top: 50px;
+        left: 100px;
+    }
+
+    .about {
+        padding: 100px 0;
+    }
+
+    .about__info {
+        padding-bottom: 60px;
+    }
+
+    .about__info-title {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .about__info-text {
+        font-size: 16px;
+        margin-bottom: 59px;
+    }
+
+    .advantages {
+        grid-template-columns: 165px 166px;
+        grid-column-gap: 15px;
+    }
+
+    .white-space {
+        display: block;
+    }
+
+    .advantage__title {
+        font-size: 18px;
+    }
+
+    .advantage__text {
+        font-size: 13px;
+    }
+
+    .products {
+        padding: 100px 0 50px 0;
+    }
+
+    .products__title {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .products__slider {
+        margin-bottom: 69px;
+    }
+
+    .product {
+        margin-bottom: 80px;
+    }
+
+    .order__title {
+        font-size: 30px;
+        margin-bottom: 29px;
+    }
+
+    .order__description {
+        font-size: 16px;
+    }
+
+    .order__image-strawberry {
+        top: 80px;
+        left: unset;
+        right: 0;
+    }
+
+    .footer {
+        padding: 50px 0;
+    }
+
+    .footer__container {
+        grid-template-columns: 1fr;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__logo {
+        margin-bottom: 40px;
+        order: 1;
+    }
+
+    .footer__phone {
+        margin-bottom: 40px;
+        order: 2;
+        grid-row-start: 2;
+        grid-column-start: 1;
+        grid-row-end: 3;
+        text-align: center;
+    }
+
+    .footer__social {
+        margin-bottom: 40px;
+        order: 3;
+        grid-row-start: 3;
+        grid-column-start: 1;
+        grid-row-end: 4;
+    }
+
+    .footer__rights {
+        order: 4;
+        grid-row-start: 4;
+        grid-row-end: 5;
+    }
+}
+
+@media screen and (max-width: 367px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .main-content {
+        padding-top: 92px;
+    }
+
+    .main-content__info {
+        max-width: 320px;
+    }
+
+    .main-content__title {
+        font-size: 28px;
+        max-width: 320px;
+    }
+
+    .main-content__text {
+        font-size: 14px;
+    }
+
+    .main-content__image {
+        width: 200px;
+    }
+
+    .main-content__image::after {
+        width: 40px;
+        height: 40px;
+    }
+
+    .main-content__image::before {
+        width: 40px;
+        height: 40px;
+    }
+
+    .about__info-description {
+        max-width: 320px;
+    }
+
+    .about__info-title {
+        font-size: 26px;
+    }
+
+    .about__info-text {
+        font-size: 14px;
+        max-width: 320px;
+        width: 100%;
+    }
+
+    .about__info-image {
+        width: 250px;
+    }
+
+    .advantages {
+        grid-template-columns: 135px 135px;
+    }
+
+    .advantage__title {
+        font-size: 14px;
+    }
+
+    .advantage__text {
+        font-size: 11px;
+    }
+
+    .products__title {
+        font-size: 26px;
+    }
+
+    .product__info {
+        font-size: 15px;
+    }
+
+    .product__buy {
+        grid-column-gap: 0;
+    }
+
+    .product__count {
+        font-size: 12px;
+    }
+
+    .product__price {
+        font-size: 12px;
+    }
+
+    .order__info {
+        max-width: 320px;
+        width: 100%;
+    }
+
+    .order__title {
+        font-size: 26px;
+    }
+
+    .order__description {
+        font-size: 14px;
+    }
+
+    .order__input {
+        width: 300px;
+    }
+
+    .order__button {
+        width: 300px;
+    }
+
+    .order__image-strawberry {
+        top: 90px;
+        left: 250px;
+        width: 52px;
+    }
+}
+
+
